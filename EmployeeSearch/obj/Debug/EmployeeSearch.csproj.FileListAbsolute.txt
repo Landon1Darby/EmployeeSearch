@@ -1,0 +1,13 @@
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\bin\Debug\Personel.mdf
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\bin\Debug\Personel_log.ldf
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\bin\Debug\EmployeeSearch.exe.config
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\bin\Debug\EmployeeSearch.exe
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\bin\Debug\EmployeeSearch.pdb
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\obj\Debug\EmployeeSearch.csproj.AssemblyReference.cache
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\obj\Debug\EmployeeSearch.Form1.resources
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\obj\Debug\EmployeeSearch.Properties.Resources.resources
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\obj\Debug\EmployeeSearch.csproj.GenerateResource.cache
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\obj\Debug\EmployeeSearch.csproj.CoreCompileInputs.cache
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\obj\Debug\EmployeeSearch.exe
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\obj\Debug\EmployeeSearch.pdb
+D:\cs 162\chapter 13\EmployeeSearch\EmployeeSearch\obj\Debug\EmployeeSearch.exe.config
